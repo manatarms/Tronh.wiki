@@ -8,7 +8,7 @@ The idea of a Tron-based game was originally brainstormed by the game's developm
 
 ##Team Members and Roles
 ###Development Team
-Sachin Fernandez, Team Leader and Programmer  
+Sachin Fernandes, Team Leader and Programmer  
 De'Shawn Presley, Graphic Design Artist and Programmer  
 Ajay Vasu, Programmer  
 Daniel "Doogie" Warner, Programmer  
