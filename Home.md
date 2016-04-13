@@ -17,7 +17,7 @@ Daniel "Doogie" Warner, Programmer
 Jacob Gust, Audio Producer
 
 ##Developement Software
-The coding base of Tronh is a Java-structured coding language frame by a program called "Arcadia", created by the Husky Game Development Team at Michigan Technological University.
+The coding base of Tronh is thorugh the Java coding language, framed by a program called "Arcadia", created by the Husky Game Development Team at Michigan Technological University.
 
 ###References
 <https://github.com/manatarms/Tronh>
